@@ -1,7 +1,7 @@
 <h1 align="center">design-dna</h1>
 
 <p align="center">
-<a href="README.md">English</a> | <a href="README.zh-CN.md">中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a> | <a href="README.es.md">Español</a> | 繁體中文
+<a href="README.md">English</a> | <a href="README.zh-CN.md">中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a> | <a href="README.es.md">Español</a> | 繁體中文 | <a href="README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 面向程式編寫代理人的技能，用於擷取、結構化並套用視覺設計身分（Design DNA），涵蓋三個維度：設計系統（可度量 token）、設計風格（定性感受）與視覺特效。
